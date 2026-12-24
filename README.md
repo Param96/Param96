@@ -40,10 +40,11 @@
 <h3 align="center"><img src="./assets/retro/h-projects.svg" alt="Featured projects" width="840"></h3>
 
 <p align="center">
-<img src="./assets/retro/p-sanvaya.svg" alt="Sanvaya AI: software intelligence for teams shipping AI-generated code. MVP in progress, private repository." width="410">
-<img src="./assets/retro/p-himdrishti.svg" alt="HimDrishti: decision support for ships in Antarctic waters, built for Smart India Hackathon 2026. Private repository." width="410">
-<a href="https://github.com/Param96/AI-Verification-Agent"><img src="./assets/retro/p-audit.svg" alt="ML Educational Data Integrity Auditing System: checks published course data against the live web. Open the repository." width="410"></a>
-<img src="./assets/retro/p-spendify.svg" alt="Spendify: a personal finance app for spending, saving goals, budgets and debt. Concept stage, no public repository yet." width="410">
+<img src="./assets/retro/p-sanvaya.svg" alt="Sanvaya AI, in development: a developer intelligence platform for understanding repositories and their architecture. Private repository." width="410">
+<img src="./assets/retro/p-himdrishti.svg" alt="Himdrishti, in development: finds and tracks icebergs in satellite radar images and plots lower-risk ship routes. Private repository." width="410">
+<a href="https://github.com/Shlok-Parekh09/AI_Deepfake_Detector"><img src="./assets/retro/p-deepfake.svg" alt="Deepfake Detection System, active team project: checks speech, images and video for signs of manipulation. Open the repository." width="410"></a>
+<a href="https://github.com/Param96/Jarvis"><img src="./assets/retro/p-jarvis.svg" alt="JARVIS, in development: a personal AI assistant with text and voice chat, web search and code indexing. Open the repository." width="410"></a>
+<a href="https://github.com/Param96/AI-Verification-Agent"><img src="./assets/retro/p-audit.svg" alt="Educational Data Integrity Auditing System, in development: audits educational datasets using web scraping, semantic embeddings and machine learning. Open the repository." width="824"></a>
 </p>
 
 <h3 align="center"><img src="./assets/retro/h-stack.svg" alt="Tech stack" width="840"></h3>
