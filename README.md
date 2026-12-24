@@ -1,285 +1,118 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=220&section=header&text=Hi%20There%2C%20I'm%20Param%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%"/>
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7F5AF0&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;ML+%2F+AI+Enthusiast+%F0%9F%A4%96;I+build+AI+Agents+%E2%9A%A1;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing Animation" />
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Full--Stack%20Developer-7F5AF0?style=for-the-badge&logo=codeforces&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ML%20Beginner-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI%20Agent%20Builder-000000?style=for-the-badge&logo=openai&logoColor=white"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,100:030014&height=3&section=header"/>
-</div>
-
-## 💫 About Me
-
-<img alt="mission log — a compact status readout" src="./assets/log.svg" width="100%"/>
-
-<br/>
-
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=88&section=header&text=🌐%20Socials&fontSize=26&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
+<!--
+  +----------------------------------------------------------+
+  |  You opened the source. Of course you did.               |
+  |                                                          |
+  |  SECRET LEVEL UNLOCKED                                   |
+  |  Cheat code:  up up down down left right left right B A  |
+  |  Reward:      open an issue titled "I found the floppy"  |
+  |               and tell me what you are building.         |
+  |                                                          |
+  |  - Param                                                 |
+  +----------------------------------------------------------+
+-->
 
 <div align="center">
 
+<img src="./assets/retro/boot.svg" alt="Welcome to Param's Digital Space. A retro CRT monitor boots up, loads to 100% and reports: status online, building something cool." width="840">
+<img src="./assets/retro/ticker.svg" alt="Welcome, traveler. You have reached a quiet corner of the information superhighway." width="840">
 
-
-
-<img alt="signal network — a satellite hub pinging out to each platform" src="./assets/signal.svg" width="100%"/>
-
-<br/>
-
-
+<img src="https://komarev.com/ghpvc/?username=Param96&label=YOU+ARE+VISITOR+NO.&color=0a7d3f&style=for-the-badge" alt="Visitor counter">
 
 </div>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=88&section=header&text=🌍%20Portfolio&fontSize=26&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
+<h3 align="center"><img src="./assets/retro/h-about.svg" alt="About me" width="840"></h3>
 
-<div align="center">
+<p align="center">
+<img src="./assets/retro/param.png" alt="Photo of Param Patel in a polaroid frame, captioned: The human behind the code" width="320">
+<img src="./assets/retro/about.svg" alt="I'm Param. I study computer science engineering in Mumbai, work as an AI/ML research intern, and spend the rest of my time turning ideas into software. Interests: AI, machine learning, AI agents, software engineering and entrepreneurship. Philosophy: building technology that makes a difference." width="500">
+</p>
 
+<h3 align="center"><img src="./assets/retro/h-now.svg" alt="Currently working on" width="840"></h3>
 
+<p align="center">
+<img src="./assets/retro/now.svg" alt="Task Manager: AI/ML research, AI-powered applications, automation and AI agents, and open-source projects are all running." width="840">
+</p>
 
-[![Website](https://img.shields.io/badge/Visit%20My%20Website-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://parampatel.in)
+<p align="center">
+<sub>Peek inside a running process: <a href="https://github.com/Param96/Jarvis"><b>Jarvis</b></a> · <a href="https://github.com/Param96/daily-bot"><b>daily-bot</b></a> · <a href="https://github.com/Param96/learning-agent"><b>learning-agent</b></a></sub>
+</p>
 
+<h3 align="center"><img src="./assets/retro/h-projects.svg" alt="Featured projects" width="840"></h3>
 
-</div>
+<p align="center">
+<img src="./assets/retro/p-sanvaya.svg" alt="Sanvaya AI: software intelligence for teams shipping AI-generated code. MVP in progress, private repository." width="410">
+<img src="./assets/retro/p-himdrishti.svg" alt="HimDrishti: decision support for ships in Antarctic waters, built for Smart India Hackathon 2026. Private repository." width="410">
+<a href="https://github.com/Param96/AI-Verification-Agent"><img src="./assets/retro/p-audit.svg" alt="ML Educational Data Integrity Auditing System: checks published course data against the live web. Open the repository." width="410"></a>
+<img src="./assets/retro/p-spendify.svg" alt="Spendify: a personal finance app for spending, saving goals, budgets and debt. Concept stage, no public repository yet." width="410">
+</p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,100:030014&height=3&section=header"/>
-</div>
+<h3 align="center"><img src="./assets/retro/h-stack.svg" alt="Tech stack" width="840"></h3>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=88&section=header&text=🎓%20Certifications&fontSize=26&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="center">
-
-
-## 🎓 Certifications
-
-</div>
-
-<table>
+<table align="center">
 <tr>
-<td width="70">
-  <img src="https://img.shields.io/badge/IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
-</td>
-<td>
-
-**IBM Full Stack Software Developer Professional Certificate**
-Completed 15 courses covering application development and cloud technologies, with hands-on experience across HTML, CSS, JavaScript, GitHub, Node.js, React, Python, Django ORM, Bootstrap, SQL & NoSQL databases, Docker, Kubernetes, OpenShift, CI/CD, microservices, serverless computing, and application security. Delivered a capstone project and a full SaaS solution built with cloud-native methodologies.
-
-</td>
+<td><code>C:\LANGUAGES</code><br><sub>Programming languages</sub></td>
+<td><img src="https://img.shields.io/badge/Python-0c131b?style=flat-square&logo=python&logoColor=39ff88" alt="Python" height="24"> <img src="https://img.shields.io/badge/TypeScript-0c131b?style=flat-square&logo=typescript&logoColor=39ff88" alt="TypeScript" height="24"> <img src="https://img.shields.io/badge/JavaScript-0c131b?style=flat-square&logo=javascript&logoColor=39ff88" alt="JavaScript" height="24"> <img src="https://img.shields.io/badge/Java-0c131b?style=flat-square&logo=openjdk&logoColor=39ff88" alt="Java" height="24"> <img src="https://img.shields.io/badge/C-0c131b?style=flat-square&logo=c&logoColor=39ff88" alt="C" height="24"> <img src="https://img.shields.io/badge/Shell-0c131b?style=flat-square&logo=gnubash&logoColor=39ff88" alt="Shell" height="24"></td>
 </tr>
 <tr>
-<td width="70">
-  <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
-</td>
-<td>
-
-**Machine Learning Specialization** (DeepLearning.AI & Stanford Online)
-Completed all three courses covering supervised learning (linear regression, logistic regression, neural networks, decision trees), unsupervised learning (clustering, anomaly detection), recommender systems, and reinforcement learning — along with best practices for building and applying ML models to real-world problems.
-
-</td>
+<td><code>C:\AI_ML</code><br><sub>AI and ML</sub></td>
+<td><img src="https://img.shields.io/badge/PyTorch-0c131b?style=flat-square&logo=pytorch&logoColor=45e3ff" alt="PyTorch" height="24"> <img src="https://img.shields.io/badge/TensorFlow-0c131b?style=flat-square&logo=tensorflow&logoColor=45e3ff" alt="TensorFlow" height="24"> <img src="https://img.shields.io/badge/scikit--learn-0c131b?style=flat-square&logo=scikitlearn&logoColor=45e3ff" alt="scikit-learn" height="24"> <img src="https://img.shields.io/badge/XGBoost-0c131b?style=flat-square" alt="XGBoost" height="24"> <img src="https://img.shields.io/badge/Pandas-0c131b?style=flat-square&logo=pandas&logoColor=45e3ff" alt="Pandas" height="24"> <img src="https://img.shields.io/badge/NumPy-0c131b?style=flat-square&logo=numpy&logoColor=45e3ff" alt="NumPy" height="24"> <img src="https://img.shields.io/badge/OpenCV-0c131b?style=flat-square&logo=opencv&logoColor=45e3ff" alt="OpenCV" height="24"></td>
+</tr>
+<tr>
+<td><code>C:\WEB</code><br><sub>Web development</sub></td>
+<td><img src="https://img.shields.io/badge/Next.js-0c131b?style=flat-square&logo=nextdotjs&logoColor=ff5fd2" alt="Next.js" height="24"> <img src="https://img.shields.io/badge/React-0c131b?style=flat-square&logo=react&logoColor=ff5fd2" alt="React" height="24"> <img src="https://img.shields.io/badge/Tailwind%20CSS-0c131b?style=flat-square&logo=tailwindcss&logoColor=ff5fd2" alt="Tailwind CSS" height="24"> <img src="https://img.shields.io/badge/Three.js-0c131b?style=flat-square&logo=threedotjs&logoColor=ff5fd2" alt="Three.js" height="24"> <img src="https://img.shields.io/badge/FastAPI-0c131b?style=flat-square&logo=fastapi&logoColor=ff5fd2" alt="FastAPI" height="24"> <img src="https://img.shields.io/badge/Node.js-0c131b?style=flat-square&logo=nodedotjs&logoColor=ff5fd2" alt="Node.js" height="24"> <img src="https://img.shields.io/badge/Spring%20Boot-0c131b?style=flat-square&logo=springboot&logoColor=ff5fd2" alt="Spring Boot" height="24"></td>
+</tr>
+<tr>
+<td><code>C:\DATABASES</code><br><sub>Databases</sub></td>
+<td><img src="https://img.shields.io/badge/PostgreSQL-0c131b?style=flat-square&logo=postgresql&logoColor=ffb52e" alt="PostgreSQL" height="24"> <img src="https://img.shields.io/badge/Supabase-0c131b?style=flat-square&logo=supabase&logoColor=ffb52e" alt="Supabase" height="24"> <img src="https://img.shields.io/badge/Redis-0c131b?style=flat-square&logo=redis&logoColor=ffb52e" alt="Redis" height="24"> <img src="https://img.shields.io/badge/MongoDB-0c131b?style=flat-square&logo=mongodb&logoColor=ffb52e" alt="MongoDB" height="24"> <img src="https://img.shields.io/badge/MySQL-0c131b?style=flat-square&logo=mysql&logoColor=ffb52e" alt="MySQL" height="24"></td>
+</tr>
+<tr>
+<td><code>C:\TOOLS</code><br><sub>Developer tools</sub></td>
+<td><img src="https://img.shields.io/badge/Git-0c131b?style=flat-square&logo=git&logoColor=39ff88" alt="Git" height="24"> <img src="https://img.shields.io/badge/GitHub%20Actions-0c131b?style=flat-square&logo=githubactions&logoColor=39ff88" alt="GitHub Actions" height="24"> <img src="https://img.shields.io/badge/Docker-0c131b?style=flat-square&logo=docker&logoColor=39ff88" alt="Docker" height="24"> <img src="https://img.shields.io/badge/Vercel-0c131b?style=flat-square&logo=vercel&logoColor=39ff88" alt="Vercel" height="24"> <img src="https://img.shields.io/badge/Postman-0c131b?style=flat-square&logo=postman&logoColor=39ff88" alt="Postman" height="24"> <img src="https://img.shields.io/badge/Figma-0c131b?style=flat-square&logo=figma&logoColor=39ff88" alt="Figma" height="24"></td>
 </tr>
 </table>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,100:030014&height=3&section=header"/>
-</div>
+<h3 align="center"><img src="./assets/retro/h-stats.svg" alt="GitHub statistics" width="840"></h3>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=88&section=header&text=💻%20Tech%20Stack&fontSize=26&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
+<p align="center">
+<img src="./assets/retro/stats.svg" alt="System Monitor: contributions, commits, pull requests, stars, contribution streak, top languages and contribution graph for Param96, refreshed daily." width="840">
+</p>
 
-<div align="center">
+<h3 align="center"><img src="./assets/retro/h-connect.svg" alt="Let's connect" width="840"></h3>
 
+<p align="center">
+<a href="https://parampatel.in"><img src="./assets/retro/c-portfolio.svg" alt="Portfolio: parampatel.in" width="200"></a>
+<a href="https://www.linkedin.com/in/paramp06/"><img src="./assets/retro/c-linkedin.svg" alt="LinkedIn: in/paramp06" width="200"></a>
+<a href="https://www.youtube.com/@TheUnfoldingMind"><img src="./assets/retro/c-youtube.svg" alt="YouTube: The Unfolding Mind" width="200"></a>
+<a href="https://github.com/Param96"><img src="./assets/retro/c-github.svg" alt="GitHub: @Param96" width="200"></a>
+</p>
 
-## 💻 Tech Stack
+```console
+C:\PARAM> dir /secrets
 
+  CURIOSITY.SYS      always loaded
+  SLEEP.EXE          file not found
+  COFFEE.DLL         in use by another process
+  IDEAS.ZIP          too large to extract
 
+C:\PARAM> fortune
+  "I like building systems that survive real-world chaos."
 
-**🔤 Languages**
-<br/>
-<div align="center">
+C:\PARAM> exit
+  Access denied. There is always one more commit. _
+```
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+<details>
+<summary><code>CERTIFICATES.DIR</code></summary>
+<br>
 
-</div>
+- **IBM Full Stack Software Developer Professional Certificate**
+- **Machine Learning Specialization**, DeepLearning.AI and Stanford Online
 
-**🤖 AI / ML & Data Science**
-<br/>
-<div align="center">
+</details>
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-blue?style=for-the-badge&logo=python&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-black?style=for-the-badge&logo=openai&logoColor=white)
-
-</div>
-
-**🎨 Frontend**
-<br/>
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-
-</div>
-
-**🗄️ Backend & Databases**
-<br/>
-<div align="center">
-
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-</div>
-
-**☁️ Cloud & Tools**
-<br/>
-<div align="center">
-
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
-
-**🎭 Design & Other**
-<br/>
-<div align="center">
-
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-
-</div>
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,100:030014&height=3&section=header"/>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=88&section=header&text=🛰️%20Mission%20Control&fontSize=26&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="center">
-
-
-## 🛰️ Mission Control
-
-<img alt="mission control — followers, stars, repos, commits, PRs, and issues as glowing medallions" src="./assets/dashboard.svg" width="100%"/>
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=60&section=header&text=🪐%20Cosmic%20Garden&fontSize=18&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="center">
-
-
-### 🪐 Cosmic Garden
-
-<img alt="cosmic garden — bioluminescent stems that grow taller and brighter the more you shipped that day" src="./assets/garden.svg" width="100%"/>
-
-<sub>Each stem is a day from the last 60 — taller and brighter the more you shipped.</sub>
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=60&section=header&text=🛰️%20Orbital%20Skyline&fontSize=18&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="center">
-
-
-### 🛰️ Orbital Skyline
-
-<img alt="orbital skyline — each week of the year as a glowing space tower" src="./assets/skyline.svg" width="100%"/>
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=60&section=header&text=✦%20Language%20Constellation&fontSize=18&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="center">
-
-
-### ✦ Language Constellation
-
-<img alt="language constellation — top languages as stars sized by real usage, connected like a constellation, with a comet sweeping across" src="./assets/constellation.svg" width="100%"/>
-
-<sub>Each star is a language — sized by how much of your code is actually written in it. Built entirely from a script in this repo calling GitHub's API directly.</sub>
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,100:030014&height=3&section=header"/>
-</div>
-
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=Param96&icon=9&color=2)](https://visitcount.itsvg.in)
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F5AF0,100:030014&height=120&section=footer"/>
-</div>
-
-<div align="center">
-<sub>Built with 💙</sub>
-</div>
+<details>
+<summary><code>MAINTENANCE.LOG</code> (written by a robot)</summary>
+<br>
 
 <!-- DAILY-BOT:START -->
 <div align="center">
@@ -313,3 +146,11 @@ Completed all three courses covering supervised learning (linear regression, log
 
 </div>
 <!-- DAILY-BOT:END -->
+
+</details>
+
+<p align="center">
+<img src="./assets/retro/footer.svg" alt="System message: PARAM.EXE has performed a perfectly legal operation and will keep running. Made with coffee and curiosity." width="840">
+</p>
+
+<!-- It is now safe to turn off your computer. -->
