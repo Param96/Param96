@@ -47,9 +47,9 @@ class Svg {
     return this.add(`<path d="M${x} ${y + h}V${y}H${x + w}v2H${x + 2}V${y + h}z" fill="${a}"/><path d="M${x + w} ${y}V${y + h}H${x}v-2H${x + w - 2}V${y}z" fill="${b}"/>`);
   }
   // Windows-95 style window; returns the inner content box.
-  window(x, y, w, h, title, { fill = C.panel, menu } = {}) {
+  window(x, y, w, h, title, { fill = C.panel, menu, bar = "url(#title)" } = {}) {
     this.bevel(x, y, w, h);
-    this.rect(x + 4, y + 4, w - 8, 26, "url(#title)");
+    this.rect(x + 4, y + 4, w - 8, 26, bar);
     this.text(title, x + 12, y + 23, 20, C.light);
     ["min", "max", "x"].forEach((b, i) => {
       const bx = x + w - 74 + i * 22 + (i === 2 ? 2 : 0), by = y + 8;

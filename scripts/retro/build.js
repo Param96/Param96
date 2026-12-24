@@ -95,7 +95,7 @@ function now() {
   const b = s.window(0, 0, 840, 290, "Task Manager - 4 processes running");
   s.rect(b.x + 2, b.y + 2, b.w - 4, 30, C.line);
   [["Process", 22], ["What it is doing", 214], ["Status", 680]].forEach(([t, x]) => s.text(t, x, b.y + 23, 21, C.dim));
-  [["research.exe", "AI/ML research", "Using models to verify and audit messy data", C.green], ["apps.exe", "AI-powered applications", "Sanvaya AI, HimDrishti", C.cyan],
+  [["research.exe", "AI/ML research", "Using models to verify and audit messy data", C.green], ["apps.exe", "AI-powered applications", "Sanvaya AI, Himdrishti, Deepfake Detection", C.cyan],
     ["agents.exe", "Automation and AI agents", "Jarvis, a multi-agent assistant", C.magenta], ["opensource.exe", "Open-source projects", "daily-bot, Jarvis, learning-agent", C.amber]]
     .forEach(([p, t, d, c], i) => {
       const y = b.y + 60 + i * 51;
@@ -107,24 +107,39 @@ function now() {
   save(s, "now.svg");
 }
 
-function project({ file, win, name, color, status, desc, tech, action, open }) {
-  const s = new Svg(410, 350, `${[].concat(name).join(" ")}. ${desc} Status: ${status}. Built with ${tech.join(", ")}.`);
-  const b = s.window(0, 0, 410, 350, win), x = b.x + 16;
-  s.rect(b.x + 2, b.y + 2, b.w - 4, 5, color);
-  const lines = Array.isArray(name) ? name : [name];
-  lines.forEach((l, i) => s.text(l, x, b.y + 38 + i * 21, lines.length > 1 ? 14 : 17, color, { font: "p" }));
-  s.text(status, x, b.y + 84, 20, C.dim);
-  s.wrap(desc, x, b.y + 112, 22, C.text, b.w - 30, 22);
-  let cx = x, cy = b.y + 208;
+// 16-column pixel icons for the project cards
+const ART = {
+  graph: ["......cccc......", "......cwwc......", "......cwwc......", "......cccc......", ".......ll.......", "...llllllllll...", "...l...ll...l...", ".gggg.mmmm.aaaa.", ".gwwg.mwwm.awwa.", ".gwwg.mwwm.awwa.", ".gggg.mmmm.aaaa.", "...l...ll.......", "...llllll.......", "......cccc......", "......cccc......"],
+  iceberg: [".......w........", "......www...r...", "......wwwi.rrr..", ".....wwwwi..r...", "....wwwwwii.....", "...wwwwwwiii....", "..wwwwwwwwiii...", "bbbbbbbbbbbbbbbb", ".niiiiiiiiiiiin.", "..niiiiiiiiiin..", "...niiiiiiiin...", "....niiiiiin....", ".....niiiin.....", "......niin......", ".......nn......."],
+  face: ["gg............gg", "g..ssss.mmmm...g", "..sssssm.mmmm...", ".ssssssmmm.mmm..", ".sskkssmmkkmmm..", ".sskkssm.kkmmm..", ".ssssssmmmm.mm..", "gggggggggggggggg", ".sssssk.mmmmmm..", ".ssssssmmmmm.m..", ".ssskkkkkkkmmm..", "..sssssmm.mmm...", "...ssssmmmmm....", "g...sss.mmm....g", "gg............gg"],
+  reactor: [".....aaaaaa.....", "...aa......aa...", "..a..cccccc..a..", ".a.cc..ww..cc.a.", ".a.c..wwww..c.a.", "a.c..w....w..c.a", "a.c.ww.ww.ww.c.a", "a.c.ww.ww.ww.c.a", "a.c..w....w..c.a", ".a.c..wwww..c.a.", ".a.cc..ww..cc.a.", "..a..cccccc..a..", "...aa......aa...", ".....aaaaaa....."],
+  audit: ["wwwwwwwwww......", "wllllllllww.....", "wwwwwwwwwwww....", "wgwlllllllww....", "wwwwwwwwwwww....", "wgwllllaaaa.....", "wwwwwwa....a....", "wrwllacccccca...", "wwwwwaccwwcca...", "wgwllacccccca...", "wwwwwwacccca....", "wllllllaaaaaa...", "wwwwwwwwwwwaaa..", "............aaa.", ".............aa."],
+};
+const ART_PAL = { c: C.cyan, w: "#ffffff", l: "#6f8798", g: C.green, m: C.magenta, a: C.amber, i: "#8fdcf5", b: "#1c6fd6", n: "#2f86b8", r: "#ff5a4d", s: "#f0c49a", k: "#1b1b1b" };
+const STATUS = { ACTIVE: C.green, "IN DEVELOPMENT": C.amber, COMPLETED: C.cyan };
+
+function project({ file, win, bar, name, icon, color, status, note, desc, tech, open, wide }) {
+  const W = wide ? 824 : 410, H = wide ? 330 : 376, size = wide ? 24 : 22;
+  const s = new Svg(W, H, `${name.join(" ")}. Status: ${status}. ${desc} Built with ${tech.join(", ")}.`);
+  s.defs = `<linearGradient id="bar"><stop stop-color="${bar[0]}"/><stop offset="1" stop-color="${bar[1]}"/></linearGradient>`;
+  const b = s.window(0, 0, W, H, win, { bar: "url(#bar)" }), x = b.x + 14, right = b.x + b.w - 14;
+  s.rect(x, b.y + 14, 72, 72, C.ink).add(`<rect x="${x + 0.5}" y="${b.y + 14.5}" width="71" height="71" fill="none" stroke="${color}"/>`);
+  s.pixels(ART[icon], x + 4, b.y + 14 + (72 - ART[icon].length * 4) / 2, 4, ART_PAL);
+  const tx = x + 86, big = wide ? 18 : name.length > 1 ? 14 : 18;
+  name.forEach((l, i) => s.text(l, tx, b.y + 36 + i * 21, big, color, { font: "p" }));
+  const sy = b.y + (name.length > 1 ? 80 : 68), sc = STATUS[status];
+  s.rect(tx, sy - 11, 10, 10, sc, status === "ACTIVE" ? 'class="blink"' : "").text(status, tx + 18, sy, 21, sc);
+  s.wrap(desc, x, b.y + 114, size, C.text, right - x, size);
+  let cx = x, cy = b.y + (wide ? 182 : 230);
   for (const t of tech) {
     const w = s.width(t, 19) + 14;
-    if (cx + w > b.x + b.w - 14) { cx = x; cy += 27; }
+    if (cx + w > right) { cx = x; cy += 27; }
     s.add(`<rect x="${cx + 0.5}" y="${cy + 0.5}" width="${w}" height="21" fill="${C.ink}" stroke="${color}"/>`).text(t, cx + 7, cy + 16, 19, color);
     cx += w + 7;
   }
-  const bw = 168, by = b.y + b.h - 40;
-  if (open) s.bevel(x, by, bw, 28).text(action, x + bw / 2, by + 20, 21, "#000", { anchor: "middle" });
-  else s.text(action, x, by + 20, 20, C.dim);
+  const by = b.y + b.h - 40;
+  if (open) s.bevel(x, by, 150, 28).text("Open repo", x + 75, by + 20, 21, "#000", { anchor: "middle" });
+  s.text(note, open ? x + 164 : x, by + 20, 20, C.dim);
   s.scanlines(b.x + 2, b.y + 2, b.w - 4, by - b.y - 8);
   save(s, file);
 }
@@ -166,14 +181,17 @@ boot(); ticker(); about(); now(); footer();
 [["h-about.svg", "About me", C.green], ["h-now.svg", "Currently working on", C.cyan], ["h-projects.svg", "Featured projects", C.magenta],
   ["h-stack.svg", "Tech stack", C.amber], ["h-stats.svg", "GitHub statistics", C.green], ["h-connect.svg", "Let's connect", C.cyan]].forEach((a) => heading(...a));
 [
-  { file: "p-sanvaya.svg", win: "SANVAYA.EXE", name: "SANVAYA AI", color: C.cyan, status: "Building the MVP", desc: "Software intelligence for teams shipping AI-generated code. It is being built to scan a repository, map its architecture and answer questions about it.",
-    tech: ["Next.js", "TypeScript", "Java", "Spring Boot", "Supabase"], action: "Private repo for now." },
-  { file: "p-himdrishti.svg", win: "HIMDRISHTI.EXE", name: "HIMDRISHTI", color: C.green, status: "Smart India Hackathon 2026", desc: "Decision support for ships in Antarctic waters. It predicts iceberg drift and sea ice, then plots a lower-risk route.",
-    tech: ["Python", "PyTorch", "XGBoost", "FastAPI", "Leaflet"], action: "Private repo for now." },
-  { file: "p-audit.svg", win: "AUDITOR.EXE", name: ["ML EDUCATIONAL DATA", "INTEGRITY AUDITING SYSTEM"], color: C.magenta, status: "Public on GitHub", desc: "Checks published course data against the live web. A trained model screens each record, and an LLM reviews the uncertain ones.",
-    tech: ["Python", "XGBoost", "FastAPI", "Celery", "Next.js", "PostgreSQL"], action: "Open repo", open: true },
-  { file: "p-spendify.svg", win: "SPENDIFY.EXE", name: "SPENDIFY", color: C.amber, status: "Concept and product design", desc: "A personal finance app for tracking spending, setting saving goals, planning budgets and paying down debt.",
-    tech: ["React Native (planned)"], action: "No public repo yet." },
+  { file: "p-sanvaya.svg", win: "SANVAYA.EXE", bar: ["#04506b", "#1aa3c4"], name: ["SANVAYA AI"], icon: "graph", color: C.cyan, status: "IN DEVELOPMENT", note: "Private repo for now.",
+    desc: "A developer intelligence platform being built to import GitHub repositories, explain the code and draw its architecture.", tech: ["Next.js", "TypeScript", "Java", "Spring Boot", "Supabase"] },
+  { file: "p-himdrishti.svg", win: "HIMDRISHTI.EXE", bar: ["#0b3f8a", "#3f9be0"], name: ["HIMDRISHTI"], icon: "iceberg", color: "#8fdcf5", status: "IN DEVELOPMENT", note: "Private repo for now.",
+    desc: "Finds icebergs in Sentinel-1 radar images with a U-Net or CFAR detector, tracks them with Kalman filters, then plots a lower-risk ship route with A*.", tech: ["Python", "PyTorch", "OpenCV", "XGBoost", "FastAPI", "Leaflet"] },
+  { file: "p-deepfake.svg", win: "DEEPFAKE.EXE", bar: ["#5c0f55", "#d04ab0"], name: ["DEEPFAKE DETECTION", "SYSTEM"], icon: "face", color: C.magenta, status: "ACTIVE", note: "Team project", open: true,
+    desc: "Checks speech, images and video for signs of manipulation, shows the evidence it sampled and exports a PDF report.", tech: ["PyTorch", "EfficientNet-B4", "OpenCV", "ONNX Runtime", "FastAPI", "React"] },
+  { file: "p-jarvis.svg", win: "JARVIS.EXE", bar: ["#7a3a00", "#e08a1a"], name: ["JARVIS"], icon: "reactor", color: C.amber, status: "IN DEVELOPMENT", note: "", open: true,
+    desc: "A personal assistant inspired by Iron Man's. Its agents chat by text or voice, search the web, run commands with permission and index code.", tech: ["Python", "FastAPI", "Whisper", "Ollama", "pgvector", "Next.js"] },
+  { file: "p-audit.svg", win: "AUDITOR.EXE", bar: ["#0b5a2c", "#2fae62"], name: ["EDUCATIONAL DATA INTEGRITY", "AUDITING SYSTEM"], icon: "audit", color: C.green, status: "IN DEVELOPMENT", note: "", open: true, wide: true,
+    desc: "Automates the auditing of educational datasets. It scrapes course pages, compares them with each record using semantic embeddings and an XGBoost classifier, and asks a local LLM about uncertain matches.",
+    tech: ["Python", "Sentence Transformers", "XGBoost", "Ollama / LLMs", "Playwright", "PostgreSQL", "Redis", "Streamlit", "Qdrant (optional)"] },
 ].forEach(project);
 connect("c-portfolio.svg", "web", "Portfolio", "parampatel.in"); connect("c-linkedin.svg", "linkedin", "LinkedIn", "in/paramp06");
 connect("c-youtube.svg", "tv", "YouTube", "The Unfolding Mind"); connect("c-github.svg", "floppy", "GitHub", "@Param96");
