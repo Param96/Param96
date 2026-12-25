@@ -132,7 +132,7 @@ C:\PARAM> exit
 | :--- | :--- | :--- | :--- | :--- |
 | [Jarvis](https://github.com/Param96/Jarvis) | 3 | 0 | 0 | 🟡 ████████░░ 80 |
 | [AI-Verification-Agent](https://github.com/Param96/AI-Verification-Agent) | 2 | 0 | 0 | 🟡 ████████░░ 80 |
-| [param-portfolio-2026](https://github.com/Param96/param-portfolio-2026) | 2 | 0 | 96 | 🟠 ██████░░░░ 65 |
+| [param-portfolio-2026](https://github.com/Param96/param-portfolio-2026) | 2 | 0 | 97 | 🟠 ██████░░░░ 65 |
 | [daily-bot](https://github.com/Param96/daily-bot) | 1 | 0 | 0 | 🟡 ████████░░ 80 |
 | [learning](https://github.com/Param96/learning) | 0 | 0 | 0 | 🟡 ███████░░░ 75 |
 
